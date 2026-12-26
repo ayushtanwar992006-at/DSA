@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ayushtanwar992006-at/DSA/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/ayushtanwar992006-at/DSA/tree/master/0016-3sum-closest) |
 | [0039-combination-sum](https://github.com/ayushtanwar992006-at/DSA/tree/master/0039-combination-sum) |
+| [0085-maximal-rectangle](https://github.com/ayushtanwar992006-at/DSA/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/ayushtanwar992006-at/DSA/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/ayushtanwar992006-at/DSA/tree/master/0118-pascals-triangle) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ayushtanwar992006-at/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -73,11 +74,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/ayushtanwar992006-at/DSA/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ayushtanwar992006-at/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ayushtanwar992006-at/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/ayushtanwar992006-at/DSA/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/ayushtanwar992006-at/DSA/tree/master/0118-pascals-triangle) |
 ## Divide and Conquer
 |  |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/ayushtanwar992006-at/DSA/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/ayushtanwar992006-at/DSA/tree/master/0143-reorder-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ayushtanwar992006-at/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1544-make-the-string-great](https://github.com/ayushtanwar992006-at/DSA/tree/master/1544-make-the-string-great) |
@@ -197,5 +201,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/ayushtanwar992006-at/DSA/tree/master/0085-maximal-rectangle) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ayushtanwar992006-at/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
